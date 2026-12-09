@@ -1,11 +1,10 @@
 /* Style rules, in the manner of a manual page. Each one applies on every page.
    1. One typeface, PT Sans, for menu, titles, headings and text. Chinese uses
       YaHei or PingFang; traditional Mongolian uses Noto Sans Mongolian.
-   2. Sizes: 17px text, 24px bold page titles, 14px bold capitals for section
+   2. Sizes: 17px text, 24px bold page titles, 16px bold capitals for section
       headings, 14px grey for dates and the footer.
-   3. Two edges. Menu, page title, date, section headings and footer start at the
-      left edge of the column. All text under them is set in by one step
-      (--indent), so the reading column is in one place on every page.
+   3. One left edge. Menu, page title, date, section headings, text, list
+      markers and footer all start at the left edge of the column.
    4. One column, 748px. Lists, lyrics boxes, equations and videos stay inside
       the text column; anything wider scrolls sideways inside it.
    5. Colours: text, one grey, the link blue, one light grey for every rule and
@@ -18,7 +17,6 @@
   --link-line: rgba(29, 79, 145, .35);
   --line: #cfcfcf;     /* every rule on the site: menu rule, borders */
   --tint: #f5f5f5;     /* code and quotes */
-  --indent: 2.5rem;    /* distance of the text from the left edge */
 }
 
 html { font-size: 106.25%; -webkit-text-size-adjust: 100%; }   /* 17px */
@@ -76,19 +74,15 @@ h1.title { margin-bottom: 1.5rem; }
 }
 /* section headings, and "# References" at the end of a post */
 h2, main h1 {
-  margin: 2rem 0 .5rem;
-  font-size: .82rem;
+  margin: 2.25rem 0 .5rem;
+  font-size: .94rem;     /* 16px: the capitals stand above the text's lowercase */
   line-height: 1.5;
   text-transform: uppercase;
-  letter-spacing: .08em;
+  letter-spacing: .06em;
 }
 main > :is(h1, h2):first-child { margin-top: 0; }
 /* a sub-heading directly under a section heading sits as close as text would */
 :is(h1, h2) + :is(h3, h4) { margin-top: 0; }
-
-/* ---- the two edges: text is set in, section headings stay on the left edge ---- */
-main { padding-left: var(--indent); }
-main > h1, main > h2 { margin-left: calc(-1 * var(--indent)); }
 
 /* math inside a heading keeps its own case and spacing */
 mjx-container { text-transform: none; letter-spacing: normal; }
@@ -100,7 +94,11 @@ strong, b { font-weight: 700; }
 main p { hyphens: auto; }
 
 /* ---- lists ---- */
-ul, ol { margin: .5rem 0 1rem; padding-left: 1.5rem; }
+/* the padding is the width of the marker, so bullets and numbers start at the
+   left edge (in em, so it also fits the smaller numbers of the references) */
+ul, ol { margin: .5rem 0 1rem; padding-left: 1.1em; }
+ol { padding-left: 1em; }
+ol:has(> li:nth-child(10)) { padding-left: 1.5em; }   /* two-digit numbers */
 li { margin: 0; }
 li::marker { color: var(--grey); }
 ol { font-variant-numeric: tabular-nums; }
@@ -170,7 +168,6 @@ footer img { opacity: .6; vertical-align: middle; }
 
 /* ---- phones ---- */
 @media (max-width: 600px) {
-  :root { --indent: 1rem; }
   nav { padding-top: 1rem; }
   .menu { font-size: .95rem; }
   .menu li { margin-right: .75rem; }
