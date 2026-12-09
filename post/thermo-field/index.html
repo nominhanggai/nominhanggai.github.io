@@ -1,8 +1,10 @@
 <!DOCTYPE html>
 <html lang="en-us">
   <head>
-	<title>Thermo-field dynamics and mixed initial states </title>
-
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Thermo-field dynamics and mixed initial states</title>
+    
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-3FM0H43JC8"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -11,25 +13,34 @@
 
   gtag('config', 'G-3FM0H43JC8');
 </script>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Thermo-field dynamics and mixed initial states | </title>
+
+    
+    <link rel="preload" href="/fonts/site-sans-regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/site-sans-bold.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/css/style.css" />
     <link rel="stylesheet" href="/css/fonts.css" />
-	<link rel="stylesheet" href="/css/custom.css" />
+    <link rel="stylesheet" href="/css/custom_add.css" />
+    <link rel="stylesheet" href="/css/custom.css" />
   </head>
 
-  <body>
+  <body class="s-post">
     <nav>
     <ul class="menu">
       
+      
+      
+      
       <li><a href="/">Home</a></li>
+      
       
       <li><a href="/about">About</a></li>
       
-      <li><a href="/post/">Posts</a></li>
+      
+      <li><a href="/post/" aria-current="page">Posts</a></li>
+      
       
       <li><a href="/links">Links</a></li>
+      
       
       <li><a href="/lyrics/">Дууны Үг</a></li>
       
@@ -37,17 +48,15 @@
     <hr/>
     </nav>
 
-<div class="article-meta">
-<h1><span class="author">Thermo-field dynamics and mixed initial states</span></h1>
 
-<h1 class="date">
-		
-		
-		
-	on 2021/02/07</h1>
+<div class="article-meta">
+<h1>Thermo-field dynamics and mixed initial states</h1>
+<p class="date">on 2021/02/07</p>
 </div>
 
+
 <main>
+
 <p>When simulating the dynamics of open quantum systems, one often assumes a pure initial state of the system part. The validity of the assumption, of course, depends on the experimental realization. In most of the excitation energy transfer experiments, a pure initial state is a faithful representation of the system because the coherent light that excites molecules makes the wave function of the system collapse to a certain state, hence factorizing the system-environment density matrix. The factorized density matrix is <code>$\rho(t=0)=\rho_\mathrm{sys}(0)\otimes\rho_\mathrm{env}(0)$</code> and the density matrix of the system at time zero (initial state)<code>$\rho_\mathrm{sys}(t=0)$</code> is a pure-state in this case.</p>
 <p>The lights in nature, however, are not always coherent. For example, the sun&rsquo;s light, the energy source of light-harvesting activities in plants, is not coherent. Incoherent lights don&rsquo;t always generate a pure state [1]. Therefore It is relevant to study the relaxation dynamics of the system starting from a mixed initial state. A very useful formalism called <em>thermo-field dynamics</em> can handle mixed states by mapping them to pure states. Once a mixed state is mapped to a pure state, all the conventional numerical methods designed for the Schroedinger equation can be applied to simulate the relaxation dynamics. In the following, thermo-field formalism is introduced.</p>
 <p>Consider an arbitrary time-dependent density matrix <code>$\rho(t)$</code>. The basis of the density matrix is eigenstates <code>$\ket{n}$</code> of the system Hamiltonian <code>$H$</code>. The expectation value of an observable <code>$A$</code> can be obtained from the trace formula <code>$\mathrm{Tr}(\rho A)$</code>. There exists a composite pure state <code>$$\ket{\psi_\rho(t)}=\rho^{1/2}\otimes \mathrm{I}\cdot \sum_{n,n'}\ket{n}\otimes \ket{n'}$$</code> that can produce the same expectation value by the normal average formula <code>$\braket{\psi_\rho(t)|A|\psi_\rho(t)}$</code>. Here <code>$\hat{\mathrm{I}}$</code> is the identity operator in the space spanned by <code>$\{\ket{n'}\}$</code> and <code>$\ket{n'}$</code> is a copy of state <code>$\ket{n}$</code>.</p>
@@ -64,10 +73,14 @@
 <p>[1] Brumer, P. (2018). Shedding (incoherent) light on quantum effects in light-induced biological processes. <em>The journal of physical chemistry letters</em>, 9(11), 2946-2955.<br>
 [2] Suzuki, M. (1991). Emerging broken symmetry in space and time. In <em>Thermal Field Theories</em> (pp. 5-15). Elsevier.</p>
 
+
 </main>
 
   <footer>
-  <script defer src="//yihui.org/js/math-code.js"></script>
+  
+
+
+<script defer src="//yihui.org/js/math-code.js"></script>
 
 <script>
     
@@ -80,7 +93,7 @@
         fontCache: 'global', 
       },
       output: {
-        font: 'mathjax-pagella'
+        font: 'mathjax-fira'
   }
     };
   </script>
@@ -90,7 +103,7 @@
 <script defer src="//yihui.org/js/center-img.js"></script>
 
 <a href="https://www.hitwebcounter.com" target="_blank">
-<img src="https://hitwebcounter.com/counter/counter.php?page=7933184&style=0007&nbdigits=6&type=ip&initCount=0" title="Free Counter" Alt="web counter"   border="0" /></a> 
+<img src="https://hitwebcounter.com/counter/counter.php?page=7933184&style=0007&nbdigits=6&type=ip&initCount=0" title="Free Counter" Alt="web counter"   border="0" /></a>
 
   
   </footer>

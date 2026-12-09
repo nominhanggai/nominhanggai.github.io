@@ -1,22 +1,6 @@
-@import url('/css/custom_add.css');
-
-@font-face {
-  font-family: 'OpenSans';
-  src: url('/files/web-resources/OpenSans-VariableFont.ttf') format('woff');
-}
-@font-face {
-  font-family: 'NewNotoSansMongolian';
-  src: url('/files/web-resources/NotoSansMongolian-20240308-LiuTuPo.ttf') format('woff');
-}
-@font-face {
-  font-family: 'Roboto';
-  src: url('/files/web-resources/RobotoFlex-VariableFont.ttf') format('woff');
-}
-
-@font-face {
-  font-family: 'Menk-Hawang-Tig';
-  src: url('/files/web-resources/MHW8103.ttf')
-}
+/* The text font, Noto Sans Mongolian and Menk Hawang Tig are
+   declared in fonts.css. The fonts below are not used by any page at the
+   moment; a browser downloads them only if a page uses them. */
 
 @font-face {
   font-family: 'Menk-Qimed-Tig';
@@ -58,13 +42,13 @@
   box-sizing: content-box;
   background-color: #E6F2FF;
   margin: 0px;
-  overflow-x: scroll;
+  overflow-x: auto;
 }
 
 .mongol-border {
   padding: 0;
   max-width: 100%;
-  margin-bottom: 10px;
+  margin: 1rem 0 1.5rem;
   box-sizing: border-box;
   border: 10px solid transparent;
   border-image: url(/files/web-resources/uul3.svg) 25% round;
@@ -85,3 +69,5 @@ ruby rb{
   line-height: 1em;
 }
 
+/* The Mongolian web font is already scaled in fonts.css (size-adjust). */
+span.mongolian { font-size: 1em; }

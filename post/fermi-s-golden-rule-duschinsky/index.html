@@ -1,8 +1,10 @@
 <!DOCTYPE html>
 <html lang="en-us">
   <head>
-	<title>Golden-rule electron transfer rate with a nonequilibrium nuclear initial condition </title>
-
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Golden-rule electron transfer rate with a nonequilibrium nuclear initial condition</title>
+    
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-3FM0H43JC8"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -11,25 +13,34 @@
 
   gtag('config', 'G-3FM0H43JC8');
 </script>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Golden-rule electron transfer rate with a nonequilibrium nuclear initial condition | </title>
+
+    
+    <link rel="preload" href="/fonts/site-sans-regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/site-sans-bold.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/css/style.css" />
     <link rel="stylesheet" href="/css/fonts.css" />
-	<link rel="stylesheet" href="/css/custom.css" />
+    <link rel="stylesheet" href="/css/custom_add.css" />
+    <link rel="stylesheet" href="/css/custom.css" />
   </head>
 
-  <body>
+  <body class="s-post">
     <nav>
     <ul class="menu">
       
+      
+      
+      
       <li><a href="/">Home</a></li>
+      
       
       <li><a href="/about">About</a></li>
       
-      <li><a href="/post/">Posts</a></li>
+      
+      <li><a href="/post/" aria-current="page">Posts</a></li>
+      
       
       <li><a href="/links">Links</a></li>
+      
       
       <li><a href="/lyrics/">Дууны Үг</a></li>
       
@@ -37,17 +48,15 @@
     <hr/>
     </nav>
 
-<div class="article-meta">
-<h1><span class="author">Golden-rule electron transfer rate with a nonequilibrium nuclear initial condition</span></h1>
 
-<h1 class="date">
-		
-		
-		
-	on 2024/04/17</h1>
+<div class="article-meta">
+<h1>Golden-rule electron transfer rate with a nonequilibrium nuclear initial condition</h1>
+<p class="date">on 2024/04/17</p>
 </div>
 
+
 <main>
+
 <h2 id="model-spin-boson">Model: spin-boson</h2>
 <p>To derive Fermi&rsquo;s golden rule rate for a nonequilibrium initial state, we use polaron transformation to remove the diagonal linear vibronic couplings (LVC). We start from the usual LVC Hamiltonian<br>
 <code>\begin{align} H_{0} &amp; =\left(E_{1}+\omega a^{\dagger}a+c_{1}(a^{\dagger}+a)\right)\left|1\right\rangle \left\langle 1\right|\\ &amp; +\left(E_{2}+\omega a^{\dagger}a+c_{2}(a^{\dagger}+a)\right)\left|2\right\rangle \left\langle 2\right|\\ V &amp; =g_{12}\left|1\right\rangle \left\langle 2\right|+h.c. \end{align}</code></p>
@@ -61,7 +70,7 @@
 <code>\begin{align} \tilde{V}= &amp; U_{p}VU_{p}^{\dagger}\\ = &amp; g_{12}\left|1\right\rangle \left\langle 2\right|e^{(a^{\dagger}-a)(c_{1}-c_{2})/\omega}+h.c. \end{align}</code></p>
 <p>To use the perturbation theory, first note<br>
 <code>\begin{align} \tilde{V}_{I}(t) &amp; =e^{i\tilde{H}_{0}t}\tilde{V}e^{-i\tilde{H}_{0}t}\\ &amp; =g_{12}\left|1\right\rangle \left\langle 2\right|e^{i\left((E_{1}-\frac{c_{1}^{2}}{\omega})-(E_{2}-\frac{c_{2}^{2}}{\omega})\right)t}e^{(a^{\dagger}e^{i\omega t}-ae^{-i\omega t})(c_{1}-c_{2})/\omega}\\ &amp; +g_{12}^{*}\left|2\right\rangle \left\langle 1\right|e^{-i\left((E_{1}-\frac{c_{1}^{2}}{\omega})-(E_{2}-\frac{c_{2}^{2}}{\omega})\right)t}e^{-(a^{\dagger}e^{i\omega t}-ae^{-i\omega t})(c_{1}-c_{2})/\omega} \end{align}</code></p>
-<h2 id="polulation-of-state-left1rightrangle-">Polulation of state <code>$\left|1\right\rangle $</code></h2>
+<h2 id="population-of-state-left1rightrangle-">Population of state <code>$\left|1\right\rangle $</code></h2>
 <p>Then we consider, the population of state <code>$\left|1\right\rangle $</code> and let the initial nuclear density matrix be <code>$\rho_{n}$</code>:<br>
 <code>\begin{align} P_{1}(t) &amp; =\mathrm{Tr}\left[\rho_{n}\left|1\right\rangle \left\langle 1\right|\underbrace{\underbrace{U_{p}^{\dagger}\hat{U}_{I}^{\dagger}(t)e^{iH_{0}t}U_{p}}_{U_{S}^{\dagger}(t)}\left|1\right\rangle \left\langle 1\right|\underbrace{U_{p}^{\dagger}e^{-iH_{0}t}\hat{U}_{I}(t)U_{p}}_{U_{S}(t)}}_{\left|1\right\rangle \left\langle 1\right|\text{in the Herisenberg picture}}\right]\\ &amp; =\mathrm{Tr}_{n}\left[\rho_{n}\left(e^{-(a^{\dagger}-a)\frac{c_{1}}{\omega}}\left\langle 1\right|\hat{U}_{I}^{\dagger}(t)\left|1\right\rangle e^{(a^{\dagger}-a)\frac{c_{1}}{\omega}}\right)\left(e^{-(a^{\dagger}-a)\frac{c_{1}}{\omega}}\left\langle 1\right|\hat{U}_{I}^{\dagger}(t)\left|1\right\rangle e^{(a^{\dagger}-a)\frac{c_{1}}{\omega}}\right)\right]\\ \\ &amp; \approx1-2\mathrm{Re}\int_{0}^{t}dt_{1}\int_{0}^{t_{1}}dt_{2}\mathrm{Tr}_{n}\left[\rho_{n}e^{-(a^{\dagger}-a)\frac{c_{1}}{\omega}}\left\langle 1\right|\tilde{V}_{I}(t_{1})\tilde{V}_{I}(t_{2})\left|1\right\rangle e^{(a^{\dagger}-a)\frac{c_{1}}{\omega}}\right] \end{align}</code></p>
 <h2 id="calculation-of-the-integrand">Calculation of the integrand</h2>
@@ -87,10 +96,14 @@
 </ol>
 </div>
 
+
 </main>
 
   <footer>
-  <script defer src="//yihui.org/js/math-code.js"></script>
+  
+
+
+<script defer src="//yihui.org/js/math-code.js"></script>
 
 <script>
     
@@ -103,7 +116,7 @@
         fontCache: 'global', 
       },
       output: {
-        font: 'mathjax-pagella'
+        font: 'mathjax-fira'
   }
     };
   </script>
@@ -113,7 +126,7 @@
 <script defer src="//yihui.org/js/center-img.js"></script>
 
 <a href="https://www.hitwebcounter.com" target="_blank">
-<img src="https://hitwebcounter.com/counter/counter.php?page=7933184&style=0007&nbdigits=6&type=ip&initCount=0" title="Free Counter" Alt="web counter"   border="0" /></a> 
+<img src="https://hitwebcounter.com/counter/counter.php?page=7933184&style=0007&nbdigits=6&type=ip&initCount=0" title="Free Counter" Alt="web counter"   border="0" /></a>
 
   
   </footer>

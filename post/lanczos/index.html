@@ -1,8 +1,10 @@
 <!DOCTYPE html>
 <html lang="en-us">
   <head>
-	<title>Lanczos tridiagonalization made simple </title>
-
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lanczos tridiagonalization made simple</title>
+    
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-3FM0H43JC8"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -11,25 +13,34 @@
 
   gtag('config', 'G-3FM0H43JC8');
 </script>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Lanczos tridiagonalization made simple | </title>
+
+    
+    <link rel="preload" href="/fonts/site-sans-regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/site-sans-bold.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/css/style.css" />
     <link rel="stylesheet" href="/css/fonts.css" />
-	<link rel="stylesheet" href="/css/custom.css" />
+    <link rel="stylesheet" href="/css/custom_add.css" />
+    <link rel="stylesheet" href="/css/custom.css" />
   </head>
 
-  <body>
+  <body class="s-post">
     <nav>
     <ul class="menu">
       
+      
+      
+      
       <li><a href="/">Home</a></li>
+      
       
       <li><a href="/about">About</a></li>
       
-      <li><a href="/post/">Posts</a></li>
+      
+      <li><a href="/post/" aria-current="page">Posts</a></li>
+      
       
       <li><a href="/links">Links</a></li>
+      
       
       <li><a href="/lyrics/">Дууны Үг</a></li>
       
@@ -37,17 +48,15 @@
     <hr/>
     </nav>
 
-<div class="article-meta">
-<h1><span class="author">Lanczos tridiagonalization made simple</span></h1>
 
-<h1 class="date">
-		
-		
-		
-	on 2021/08/23</h1>
+<div class="article-meta">
+<h1>Lanczos tridiagonalization made simple</h1>
+<p class="date">on 2021/08/23</p>
 </div>
 
+
 <main>
+
 <p>Given a real symmetric matrix <code>$A$</code>, one way to tridigonalize <code>$A$</code> is the Lanczos procedure which I will introduce below. To transform <code>$A$</code> into a tridiagonal matrix <code>$T$</code>, we need an orthogonal matrix <code>$U$</code>: <code>$U^\dagger A U = T$</code> which implies <code>$UT=AU$</code>. Here,<br>
 <code>$$ T =  \begin{pmatrix} \alpha_1 &amp; \beta_2 &amp;                &amp;  &amp; \\ \beta_2 &amp; \alpha_2 &amp; \beta_3       &amp;        &amp; \\ &amp; \ddots   &amp; \ddots         &amp; \ddots  &amp;\\ &amp;          &amp; \beta_{N-1}   &amp; \alpha_{N-1}  &amp;\beta_{N}\\ &amp;          &amp;                &amp; \beta_N  &amp;\alpha_{N}\\ \end{pmatrix}. $$</code></p>
 <p>We set <code>$U=[\vec v_1,\vec v_2,\vec v_3,\cdots,\vec v_N]$</code> where <code>$\vec v_i$</code> is a column of <code>$U$</code> and the <code>$\vec v_i$</code>&rsquo;s are orthogonal to each other. We further use the equation <code>$UT=AU$</code> to obtain the relationships of the vectors <code>$\vec v_1,\vec v_2,\vec v_3,\cdots,\vec v_N$</code>. The left side of the equation <code>$UT=AU$</code>, <code>$U T$</code> is equal to<br>
@@ -60,10 +69,14 @@ which can be used to recursively solve for the columns (<code>$v_i$</code>&rsquo
 <h1 id="references">References</h1>
 <p>[1] <a href="https://blog.csdn.net/seventonight/article/details/116450549">https://blog.csdn.net/seventonight/article/details/116450549</a>.</p>
 
+
 </main>
 
   <footer>
-  <script defer src="//yihui.org/js/math-code.js"></script>
+  
+
+
+<script defer src="//yihui.org/js/math-code.js"></script>
 
 <script>
     
@@ -76,7 +89,7 @@ which can be used to recursively solve for the columns (<code>$v_i$</code>&rsquo
         fontCache: 'global', 
       },
       output: {
-        font: 'mathjax-pagella'
+        font: 'mathjax-fira'
   }
     };
   </script>
@@ -86,7 +99,7 @@ which can be used to recursively solve for the columns (<code>$v_i$</code>&rsquo
 <script defer src="//yihui.org/js/center-img.js"></script>
 
 <a href="https://www.hitwebcounter.com" target="_blank">
-<img src="https://hitwebcounter.com/counter/counter.php?page=7933184&style=0007&nbdigits=6&type=ip&initCount=0" title="Free Counter" Alt="web counter"   border="0" /></a> 
+<img src="https://hitwebcounter.com/counter/counter.php?page=7933184&style=0007&nbdigits=6&type=ip&initCount=0" title="Free Counter" Alt="web counter"   border="0" /></a>
 
   
   </footer>
